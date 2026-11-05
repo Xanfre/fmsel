@@ -23,6 +23,7 @@
 #if __cplusplus >= 201103L
 #include <stdint.h>
 #endif
+#include <stdlib.h>
 #include <time.h>
 #include <sys/types.h>
 #include <sys/stat.h>
