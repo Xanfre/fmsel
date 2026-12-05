@@ -8,7 +8,7 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_STANDARD 11)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-option(BUILD_TOOLS "Build FMSel tools" ON)
+option(BUILD_EXAMPLES "Build example programs" ON)
 option(MP3_SUPPORT "Enable MP3 support" ON)
 option(OGG_SUPPORT "Enable Ogg Vorbis support" ON)
 option(OPUS_SUPPORT "Enable Opus support" ON)
@@ -193,7 +193,7 @@ install(
 	DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}
 )
 
-if (BUILD_TOOLS)
+if (BUILD_EXAMPLES)
 	if (WIN32)
 		set(EXE_TYPE WIN32)
 	endif()
@@ -201,7 +201,7 @@ if (BUILD_TOOLS)
 	add_executable(
 		fmsel_launch
 		${EXE_TYPE}
-		fmsel_launch.c
+		examples/fmsel_launch.c
 	)
 
 	target_link_libraries(fmsel_launch PRIVATE fmsel)
