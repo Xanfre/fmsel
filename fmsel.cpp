@@ -13333,10 +13333,6 @@ extern "C" int FMSELAPI SelectFM(sFMSelectorData *data)
 		return kSelFMRet_Cancel;
 	}
 
-#ifndef _WIN32
-	setlocale(LC_ALL, "");
-#endif
-
 	g_pFMSelData = data;
 	CleanDirSlashes(g_pFMSelData->sRootPath);
 
