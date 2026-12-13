@@ -1,6 +1,9 @@
 ## About
 FMSel is a fan mission selector and manager for games based on the Dark Engine. Information pertaining to its use and operation can be found in `fmsel.odg`.  
+
 This repository is a fork of the original release of FMSel included with the NewDark binaries. It is currently based on the latest original release.  
+
+This project was written, and will continue to be maintained, without the use of LLMs or any form of generative AI for any purpose. When contributing to this repository, please do not use AI in any way, shape, or form.
 
 ## Building
 To build the source on Windows, you will need Visual Studio 2008 Professional with Service Pack 1 or MinGW-w64.  
